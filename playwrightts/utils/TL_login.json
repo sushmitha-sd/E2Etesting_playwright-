@@ -1,0 +1,185 @@
+{
+  "cookies": [
+    {
+      "name": "JSESSIONID",
+      "value": "DD445698FEE222BFCEC04FDD46828F7B.jvm1",
+      "domain": "leaftaps.com",
+      "path": "/opentaps",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "JSESSIONID",
+      "value": "524138C5DEF6A2FA4DD5B58D3B38A8B5.jvm1",
+      "domain": "leaftaps.com",
+      "path": "/crmsfa",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "OFBiz.Visitor",
+      "value": "1550802",
+      "domain": "leaftaps.com",
+      "path": "/",
+      "expires": 1803878981.551848,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "CLID",
+      "value": "1d76f2626fa1490d9658f7e2e8bad0a7.20260301.20270301",
+      "domain": "www.clarity.ms",
+      "path": "/",
+      "expires": 1803878978.129645,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_clck",
+      "value": "1tr5aiq%5E2%5Eg3z%5E0%5E2251",
+      "domain": ".leaftaps.com",
+      "path": "/",
+      "expires": 1803878978,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gid",
+      "value": "GA1.2.2013027310.1772342979",
+      "domain": ".leaftaps.com",
+      "path": "/",
+      "expires": 1772429381,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gat_gtag_UA_241053063_1",
+      "value": "1",
+      "domain": ".leaftaps.com",
+      "path": "/",
+      "expires": 1772343038,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "MUID",
+      "value": "3B75611CB0A06F5924BF7613B1DF6E8C",
+      "domain": ".bing.com",
+      "path": "/",
+      "expires": 1806038979.255292,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".c.bing.com",
+      "path": "/",
+      "expires": 1772947779.255378,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SRM_B",
+      "value": "3B75611CB0A06F5924BF7613B1DF6E8C",
+      "domain": ".c.bing.com",
+      "path": "/",
+      "expires": 1806038979.255475,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SM",
+      "value": "C",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MUID",
+      "value": "3B75611CB0A06F5924BF7613B1DF6E8C",
+      "domain": ".clarity.ms",
+      "path": "/",
+      "expires": 1806038979.455667,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": 1772947779.455754,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ANONCHK",
+      "value": "0",
+      "domain": ".c.clarity.ms",
+      "path": "/",
+      "expires": 1772343579.455793,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ga_BFM17W6LPR",
+      "value": "GS2.1.s1772342978$o1$g1$t1772342981$j57$l0$h0",
+      "domain": ".leaftaps.com",
+      "path": "/",
+      "expires": 1806902981.121392,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_XC5DRQT2CH",
+      "value": "GS2.1.s1772342978$o1$g1$t1772342981$j57$l0$h0",
+      "domain": ".leaftaps.com",
+      "path": "/",
+      "expires": 1806902981.127783,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.2.1241872130.1772342978",
+      "domain": ".leaftaps.com",
+      "path": "/",
+      "expires": 1806902981.182469,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_clsk",
+      "value": "cr4iea%5E1772342981512%5E2%5E1%5Ev.clarity.ms%2Fcollect",
+      "domain": ".leaftaps.com",
+      "path": "/",
+      "expires": 1772429381,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}

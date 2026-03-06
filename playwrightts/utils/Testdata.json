@@ -1,0 +1,20 @@
+[
+  {
+    "testid": "TC001",
+    "username": "sushma24dhana@gmail.com",
+    "pwd": "Sushmi@24",
+    "productName": "ZARA COAT 3",
+    "cvvcode": "234",
+    "name": "SushmithaDhanasekaran",
+    "country": "Ind"
+  },
+  {
+    "testid": "TC002",
+    "username": "sushma24dhana@gmail.com",
+    "pwd": "Sushmi@24",
+    "productName": "ADIDAS ORIGINAL",
+    "cvvcode": "567",
+    "name": "TestUser",
+    "country": "Ind"
+  }
+]
