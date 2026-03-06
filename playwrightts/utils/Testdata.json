@@ -1,0 +1,29 @@
+[{
+      "TestId":"TC001",
+      "username": "Demosalesmanager",
+      "pwd": "crmsfa",
+      "COMPANY_NAME": "MFA",
+      "LEAD_FIRST_NAME": "sushma",
+      "LEAD_LAST_NAME": "dhana",
+      "SALUTATION": "Mrs",
+      "TITLE": "Playwright Tester",
+      "ANNUAL_REVENUE" : "23433",
+      "DEPARTMENT": "QEA",
+      "LEAD_PHONE_NUMBER" : "9876543123",
+      "PREFERRED_CURRANCY": "USD"
+      
+},{
+      "TestId":"TC002",
+      "username": "Demosalesmanager",
+      "pwd": "crmsfa",
+      "COMPANY_NAME": "MPFA",
+      "LEAD_FIRST_NAME": "sushmitha",
+      "LEAD_LAST_NAME": "dhanasekaran",
+      "SALUTATION": "Mrs",
+      "TITLE": "Playwright Tester",
+      "ANNUAL_REVENUE" : "36453",
+      "DEPARTMENT": "QA",
+      "LEAD_PHONE_NUMBER" : "9874563123",
+      "PREFERRED_CURRANCY": "USD"
+}]
+    
